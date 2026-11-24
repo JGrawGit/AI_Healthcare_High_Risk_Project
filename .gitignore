@@ -1,0 +1,13 @@
+# Ignore everything...
+*
+
+# ...but allow directories to be traversed
+!*/
+
+# Only track notebooks and PNG figures
+!*.ipynb
+!*.png
+!.gitignore
+
+# Never track Jupyter checkpoints
+.ipynb_checkpoints/
