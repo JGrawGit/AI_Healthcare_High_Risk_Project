@@ -8,6 +8,8 @@
 !*.ipynb
 !*.png
 !.gitignore
+!README.md
+!ReadME.md
 
 # Never track Jupyter checkpoints
 .ipynb_checkpoints/
